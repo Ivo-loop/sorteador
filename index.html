@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Salve uma lista de nomes no navegador e faça um sorteio.">
+  <title>Sorteador de nomes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="intro">
+      <span class="eyebrow">Simples e rápido</span>
+      <h1>Sorteador de nomes</h1>
+      <p>Monte sua lista e deixe a sorte escolher por você.</p>
+    </header>
+
+    <div class="layout">
+      <section class="card" aria-labelledby="lista-titulo">
+        <div class="section-heading">
+          <span class="step" aria-hidden="true">01</span>
+          <div><h2 id="lista-titulo">Sua lista</h2><p>Adicione um nome por linha.</p></div>
+        </div>
+        <label for="nomes">Nomes dos participantes</label>
+        <textarea id="nomes" rows="10" placeholder="Ana&#10;Bruno&#10;Carla" aria-describedby="lista-ajuda"></textarea>
+        <p id="lista-ajuda" class="hint">A lista fica salva neste navegador. Salve as alterações antes de sortear.</p>
+        <button id="salvar" class="button secondary" type="button">Salvar/atualizar lista</button>
+        <p id="mensagem" class="message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="card draw-card" aria-labelledby="sorteio-titulo">
+        <div class="section-heading">
+          <span class="step" aria-hidden="true">02</span>
+          <div><h2 id="sorteio-titulo">Hora do sorteio</h2><p>Quem será a pessoa escolhida?</p></div>
+        </div>
+        <div class="result-box">
+          <span class="result-label">Nome sorteado</span>
+          <p id="resultado" class="result" aria-live="polite">Seu resultado aparece aqui</p>
+        </div>
+        <button id="sortear" class="button primary" type="button">Sortear nome <span aria-hidden="true">✦</span></button>
+        <p class="hint draw-hint">Cada linha salva participa do sorteio. Um nome pode sair mais de uma vez.</p>
+      </section>
+    </div>
+    <footer>Feito para deixar a escolha com a sorte <span aria-hidden="true">✦</span></footer>
+  </main>
+</body>
+</html>
