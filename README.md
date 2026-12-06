@@ -1,5 +1,7 @@
 # Sorteador de nomes
 
+[Acesse o sorteador](https://ivo-loop.github.io/sorteador/).
+
 Projeto de uma página estática para sortear um nome de uma lista. A lista será informada pelo usuário e salva no próprio navegador, permanecendo disponível após fechar e abrir a página novamente.
 
 Os requisitos e critérios de aceite estão em [ESPECIFICACAO.md](ESPECIFICACAO.md).

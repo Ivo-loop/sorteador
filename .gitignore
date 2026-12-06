@@ -1,0 +1,7 @@
+# Configurações locais de editores
+.idea/
+.vscode/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
